@@ -14,7 +14,7 @@ from streamlit_folium import st_folium
 # ==========================================
 st.set_page_config(
     page_title="Land-Water Classification System",
-    page_icon="🌍",
+    page_icon="🌍",  
     layout="wide"
 )
 

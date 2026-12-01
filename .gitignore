@@ -4,3 +4,7 @@ __pycache__/
 *.py[cod]
 .env
 .ipynb_checkpoints/
+.venv/
+*.pth
+*.pt
+sprintprojert3exrta1_backup.ipynb
